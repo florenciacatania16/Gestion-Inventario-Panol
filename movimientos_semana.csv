@@ -1,0 +1,801 @@
+Componente,Movimiento
+Capacitor 100uF,50
+Resistencia 4.7k,-20
+LED Azul,50
+Arduino Nano,-10
+Capacitor 470uF,50
+Sensor Ultrasonico HC-SR04,50
+Capacitor 100uF,-5
+Capacitor 1uF,-2
+Display OLED,-10
+Arduino Uno,-1
+Sensor LDR,100
+Capacitor 100uF,-5
+Capacitor 10nF,-1
+LED Azul,50
+Capacitor 470uF,-20
+Capacitor 470uF,-10
+Microcontrolador ESP32,-5
+Motor DC 5V,-5
+Motor DC 5V,100
+Transistor BC547,-1
+Capacitor 100uF,-10
+Resistencia 10k,50
+Resistencia 1k,-10
+Arduino Uno,-10
+MOSFET IRFZ44N,50
+Sensor DHT11,-10
+Microcontrolador ESP32,-10
+Resistencia 1k,-1
+Capacitor 100uF,-1
+Driver L298N,50
+Arduino Uno,-1
+Display LCD 16x2,-I
+Sensor DHT11,50
+Transistor BC547,-10
+Sensor Ultrasonico HC-SR04,-10
+Transistor 2N2222,-2
+Diodo Zener 5.1V,-5
+Motor Servo,-1
+Transistor 2N2222,100
+Diodo Zener 5.1V,-10
+Resistencia 10k,-2O
+LED Rojo,-10
+Capacitor 10nF,-5
+LED Amarillo,-5
+Transistor BC547,-2
+Motor Servo,100
+LED Rojo,100
+Capacitor 10nF,-20
+Microcontrolador ESP32,-2
+LED Verde,-2
+Capacitor 1uF,50
+Capacitor 10nF,100
+Diodo Zener 5.1V,-5
+Arduino Uno,-20
+Diodo 1N4007,-20
+LED Azul,-20
+Motor DC 5V,-5
+LED Amarillo,-1
+Transistor 2N2222,-2
+LED Azul,-2
+Resistencia 220,-2
+Transistor TIP120,-10
+LED Amarillo,-5
+Microcontrolador ESP32,-2
+Resistencia 1k,100
+Sensor LDR,50
+Transistor 2N2222,-20
+Resistencia 4.7k,-5
+Resistencia 1k,-5
+LED Azul,-5
+Display OLED,-2
+Resistencia 10k,-20
+Capacitor 100uF,100
+LED Amarillo,100
+MOSFET IRFZ44N,-10
+Capacitor 10nF,-2
+Resistencia 1k,-5
+Diodo 1N4148,100
+Arduino Nano,50
+Sensor LDR,-1
+Resistencia 220,50
+LED Verde,-10
+LED Rojo,50
+Capacitor 470uF,50
+Display LCD 16x2,-1
+Motor Servo,-2
+Sensor Ultrasonico HC-SR04,-20
+Transistor BC547,100
+Transistor 2N2222,-1
+Arduino Uno,-20
+Display OLED,-2
+Display LCD 16x2,-5
+Capacitor 1uF,-10
+Resistencia 4.7k,-20
+Resistencia 1k,-2
+LED Azul,-5
+Diodo Zener 5.1V,-20
+LED Verde,-5
+Transistor 2N2222,-2
+MOSFET IRFZ44N,100
+Motor Servo,-10
+Diodo 1N4148,-2
+Motor Servo,-1
+Transistor BC547,-1
+Transistor 2N2222,-1
+Capacitor 10nF,-20
+Arduino Nano,-20
+Resistencia 220,-10
+Diodo 1N4148,-10
+Resistencia 10k,-10
+Resistencia 10k,100
+Capacitor 1uF,-20
+LED Azul,-10
+LED Amarillo,100
+Diodo Zener 5.1V,100
+Diodo 1N4148,-20
+LED Verde,-1
+Capacitor 470uF,-S
+MOSFET IRFZ44N,100
+LED Azul,-10
+Resistencia 4.7k,-10
+Arduino Nano,100
+Microcontrolador ESP32,-20
+Display OLED,-10
+Resistencia 220,-20
+Motor DC 5V,-10
+Capacitor 100uF,-5
+Capacitor 10nF,-5
+Resistencia 1k,-20
+Resistencia 220,-1
+Capacitor 10nF,-20
+Sensor LDR,-5
+Transistor TIP120,-2
+Motor Servo,-10
+MOSFET IRFZ44N,-5
+Sensor LDR,100
+LED Verde,-5
+Motor Servo,-10
+Diodo 1N4007,-2
+LED Amarillo,-5
+Sensor Ultrasonico HC-SR04,-20
+Driver L298N,-2
+MOSFET IRFZ44N,100
+Transistor BC547,-2
+LED Verde,50
+MOSFET IRFZ44N,-20
+Microcontrolador ESP32,-2
+Display LCD 16x2,-10
+Arduino Nano,50
+Sensor Ultrasonico HC-SR04,-20
+Transistor 2N2222,50
+Sensor Ultrasonico HC-SR04,50
+Driver L298N,-20
+Sensor Ultrasonico HC-SR04,100
+Sensor Ultrasonico HC-SR04,100
+Resistencia 220,-1
+Transistor BC547,-20
+Diodo 1N4148,-1
+LED Verde,-5
+LED Amarillo,100
+LED Amarillo,50
+Display LCD 16x2,-20
+LED Amarillo,100
+Arduino Nano,-5
+Sensor DHT11,100
+LED Verde,-1
+Diodo 1N4007,100
+Diodo Zener 5.1V,-1
+Capacitor 1uF,-5
+Sensor LDR,100
+LED Rojo,50
+Sensor DHT11,-5
+Capacitor 100uF,-1
+Motor DC 5V,50
+LED Verde,-1
+Capacitor 10nF,-10
+Capacitor 100uF,-20
+LED Azul,-10
+LED Verde,100
+Motor Servo,-1
+Display OLED,-1
+Capacitor 1uF,-10
+LED Amarillo,-5
+Motor Servo,100
+LED Azul,-1
+Diodo 1N4148,-10
+Microcontrolador ESP32,-20
+Arduino Uno,-2
+Microcontrolador ESP32,-5
+Motor Servo,-5
+Sensor Ultrasonico HC-SR04,-2
+Resistencia 4.7k,-1
+MOSFET IRFZ44N,-5
+Diodo 1N4007,-20
+Resistencia 220,50
+Transistor TIP120,-2
+Sensor Ultrasonico HC-SR04,-2
+Sensor LDR,50
+Capacitor 1uF,50
+Transistor 2N2222,-10
+Resistencia 1k,100
+LED Verde,-5
+Display LCD 16x2,50
+Diodo 1N4007,-5
+Resistencia 220,-2
+Capacitor 470uF,-2
+Capacitor 10nF,-1
+Transistor TIP120,-5
+Resistencia 4.7k,-10
+MOSFET IRFZ44N,50
+Diodo 1N4148,-1
+LED Rojo,-2
+LED Verde,-5
+Resistencia 220,-20
+Resistencia 4.7k,-1
+Transistor TIP120,-1
+Transistor BC547,-5
+Resistencia 10k,-2
+LED Amarillo,100
+Diodo 1N4007,100
+LED Azul,-2
+LED Verde,-5
+Resistencia 10k,-10
+Resistencia 10k,100
+Display OLED,100
+Arduino Nano,100
+Arduino Nano,-2
+Sensor Ultrasonico HC-SR04,-10
+Diodo 1N4148,100
+Motor DC 5V,-10
+Resistencia 1k,-10
+Transistor 2N2222,-1
+Motor DC 5V,50
+Microcontrolador ESP32,-20
+Transistor BC547,50
+LED Amarillo,-2
+Diodo 1N4148,100
+Resistencia 220,100
+LED Amarillo,50
+Capacitor 1uF,-20
+Resistencia 10k,-1
+Resistencia 220,-20
+Sensor LDR,50
+Capacitor 1uF,-20
+Display OLED,-2
+Arduino Uno,-2
+Capacitor 100uF,50
+Transistor BC547,100
+LED Rojo,-10
+LED Verde,-2
+Resistencia 220,-5
+Capacitor 470uF,100
+Transistor TIP120,-2
+Resistencia 4.7k,100
+LED Amarillo,-1
+LED Verde,-1
+Capacitor 10nF,-5
+Resistencia 220,-10
+Sensor DHT11,100
+LED Azul,-20
+Diodo Zener 5.1V,-5
+Diodo 1N4007,100
+Resistencia 4.7k,100
+Capacitor 1uF,-20
+LED Azul,50
+Driver L298N,-1
+Resistencia 1k,-1
+Transistor 2N2222,-10
+Capacitor 100uF,50
+Arduino Uno,-5
+Sensor LDR,-10
+Sensor Ultrasonico HC-SR04,-5
+Arduino Nano,-5
+Diodo 1N4007,-2
+Sensor LDR,-1
+LED Verde,-20
+Arduino Uno,100
+Diodo 1N4007,-1
+Resistencia 1k,-1
+Resistencia 220,-5
+Diodo Zener 5.1V,-5
+Motor Servo,100
+Capacitor 10nF,-5
+Motor Servo,-20
+MOSFET IRFZ44N,50
+Diodo 1N4007,-10
+Resistencia 1k,-2
+Microcontrolador ESP32,-2
+Diodo 1N4148,-2
+Capacitor 100uF,50
+Sensor Ultrasonico HC-SR04,-1
+MOSFET IRFZ44N,-5
+LED Azul,-20
+Driver L298N,-20
+Capacitor 100uF,-1
+Microcontrolador ESP32,50
+Resistencia 4.7k,-1
+Resistencia 220,-20
+MOSFET IRFZ44N,50
+Microcontrolador ESP32,-5
+Sensor Ultrasonico HC-SR04,50
+LED Azul,100
+Capacitor 470uF,-2
+Transistor BC547,100
+Resistencia 1k,-10
+Sensor DHT11,-10
+Driver L298N,50
+Sensor Ultrasonico HC-SR04,50
+MOSFET IRFZ44N,50
+Diodo 1N4007,-2
+Resistencia 10k,-20
+LED Verde,-20
+Resistencia 220,-10
+Diodo 1N4007,-20
+Resistencia 1k,-10
+Arduino Uno,-2
+LED Azul,-10
+Motor DC 5V,-1
+Display LCD 16x2,-10
+Diodo 1N4148,-20
+Arduino Uno,50
+Arduino Uno,50
+Diodo Zener 5.1V,-20
+Display OLED,-2
+Arduino Uno,-10
+Sensor LDR,-1
+Display LCD 16x2,-1
+Capacitor 470uF,-5
+Diodo 1N4148,-10
+Display OLED,50
+LED Azul,-1
+Display LCD 16x2,-2
+Transistor BC547,-2
+Capacitor 1uF,-10
+Microcontrolador ESP32,-2
+Arduino Uno,100
+Driver L298N,-20
+Capacitor 100uF,100
+Arduino Nano,-10
+Display OLED,-20
+Sensor DHT11,-20
+Capacitor 100uF,-10
+Resistencia 1k,-2
+Transistor TIP120,-20
+LED Rojo,-20
+Diodo 1N4148,-1
+LED Azul,-20
+Diodo Zener 5.1V,-1
+Resistencia 1k,-2
+Resistencia 1k,-5
+Resistencia 1k,-10
+Resistencia 10k,50
+Diodo 1N4148,100
+Arduino Nano,50
+Capacitor 10nF,-2
+LED Verde,-10
+Capacitor 1uF,-20
+Transistor TIP120,100
+Capacitor 1uF,50
+Microcontrolador ESP32,-20
+Capacitor 470uF,-20
+MOSFET IRFZ44N,-20
+Resistencia 1k,-5
+Diodo 1N4148,50
+LED Verde,-5
+LED Azul,100
+Capacitor 10nF,100
+Capacitor 10nF,-1
+Sensor DHT11,-20
+Microcontrolador ESP32,50
+Capacitor 100uF,50
+Resistencia 1k,-10
+Driver L298N,50
+Transistor TIP120,-10
+MOSFET IRFZ44N,-2
+Resistencia 1k,-10
+Diodo Zener 5.1V,-1
+Diodo Zener 5.1V,100
+Sensor LDR,-5
+Arduino Uno,-2
+Resistencia 1k,50
+Resistencia 10k,-10
+Motor DC 5V,-1
+Driver L298N,-1
+Display OLED,-2
+Transistor TIP120,-5
+Resistencia 220,50
+LED Verde,100
+Display LCD 16x2,-5
+Resistencia 4.7k,50
+Resistencia 220,-2
+Resistencia 1k,-5
+Transistor TIP120,100
+Motor DC 5V,-10
+Capacitor 100uF,-20
+Diodo 1N4007,100
+Capacitor 470uF,-5
+Microcontrolador ESP32,-1
+Arduino Uno,50
+LED Verde,-2
+LED Azul,50
+Transistor 2N2222,-20
+Arduino Nano,-1
+Arduino Uno,-1
+Driver L298N,-20
+LED Amarillo,-10
+Motor Servo,-5
+Motor Servo,-5
+Resistencia 10k,-5
+Arduino Uno,50
+Sensor Ultrasonico HC-SR04,100
+LED Azul,-5
+Motor Servo,-Z0
+Sensor DHT11,-20
+Sensor DHT11,50
+LED Verde,50
+Sensor LDR,-1
+Capacitor 470uF,-2
+Arduino Uno,-10
+Capacitor 1uF,-5
+Sensor Ultrasonico HC-SR04,50
+Capacitor 10nF,-5
+Driver L298N,-5
+Sensor Ultrasonico HC-SR04,-1
+Resistencia 10k,-l
+Resistencia 10k,-20
+Display OLED,-2
+Motor Servo,-5
+Arduino Nano,100
+Diodo 1N4007,-5
+MOSFET IRFZ44N,-10
+LED Amarillo,100
+Transistor TIP120,100
+Capacitor 10nF,50
+LED Rojo,-5
+Sensor DHT11,100
+Sensor DHT11,-5
+Transistor TIP120,-1
+Diodo 1N4007,-10
+LED Azul,-2
+Diodo 1N4148,100
+Sensor DHT11,-1
+Display OLED,50
+Resistencia 4.7k,-20
+LED Amarillo,100
+MOSFET IRFZ44N,50
+MOSFET IRFZ44N,-10
+Transistor 2N2222,50
+Capacitor 1uF,-5
+Capacitor 470uF,50
+LED Verde,100
+Resistencia 220,-20
+Sensor LDR,-2
+LED Rojo,-20
+Capacitor 100uF,-2
+Arduino Nano,-1
+Transistor 2N2222,-20
+Sensor LDR,100
+Resistencia 10k,-1
+Motor DC 5V,100
+Capacitor 1uF,-10
+Driver L298N,-10
+Display OLED,-20
+Display LCD 16x2,100
+Transistor 2N2222,-5
+Motor DC 5V,-10
+Transistor BC547,-2
+Arduino Uno,50
+Transistor BC547,-1
+Sensor DHT11,100
+Resistencia 1k,-2
+Resistencia 220,-10
+Capacitor 470uF,100
+Resistencia 1k,-10
+Transistor TIP120,-5
+LED Rojo,-10
+Sensor LDR,-1
+Diodo Zener 5.1V,-10
+Sensor Ultrasonico HC-SR04,-5
+Transistor 2N2222,-5
+LED Rojo,-5
+Sensor DHT11,50
+LED Azul,-10
+Diodo 1N4007,100
+Display LCD 16x2,-10
+Sensor Ultrasonico HC-SR04,100
+LED Azul,100
+Motor Servo,100
+Driver L298N,-5
+MOSFET IRFZ44N,-20
+Resistencia 4.7k,-5
+LED Azul,50
+Sensor DHT11,-5
+Diodo 1N4148,-2
+Diodo 1N4007,-5
+Sensor DHT11,100
+Arduino Uno,-5
+Transistor BC547,-20
+Motor DC 5V,100
+LED Amarillo,-5
+Resistencia 4.7k,-5
+Resistencia 220,50
+Sensor LDR,-2
+Display OLED,-20
+Transistor 2N2222,-20
+Resistencia 4.7k,50
+Sensor LDR,100
+Display OLED,-20
+LED Rojo,-10
+Resistencia 10k,-5
+Sensor LDR,-10
+Transistor 2N2222,-5
+Diodo 1N4007,50
+LED Rojo,100
+Diodo 1N4007,-10
+Sensor Ultrasonico HC-SR04,100
+LED Verde,-5
+Resistencia 4.7k,-1
+Motor Servo,-1
+Capacitor 10nF,100
+Transistor TIP120,100
+Capacitor 470uF,-5
+Transistor BC547,50
+Resistencia 220,-20
+Resistencia 4.7k,-5
+Capacitor 470uF,-1
+Resistencia 10k,100
+LED Verde,-20
+Diodo 1N4148,-1
+Capacitor 1uF,-10
+Capacitor 100uF,100
+MOSFET IRFZ44N,-5
+LED Verde,-2
+Microcontrolador ESP32,-20
+Diodo 1N4007,-5
+Arduino Nano,-2
+Capacitor 1uF,-20
+Motor DC 5V,-10
+Microcontrolador ESP32,100
+Display OLED,-5
+Resistencia 220,-10
+Display OLED,-20
+LED Amarillo,-5
+LED Azul,100
+Display OLED,50
+Transistor TIP120,-2
+Sensor DHT11,100
+Microcontrolador ESP32,-1
+Capacitor 100uF,-5
+Capacitor 100uF,-20
+LED Verde,-20
+MOSFET IRFZ44N,100
+Resistencia 1k,-1
+LED Verde,-10
+LED Rojo,-2
+LED Verde,-20
+Diodo 1N4007,50
+Display OLED,-1
+Display OLED,50
+Transistor TIP120,-1
+Microcontrolador ESP32,100
+Resistencia 220,-5
+LED Azul,-2
+Resistencia 4.7k,-1
+Diodo 1N4148,-10
+Sensor DHT11,100
+Transistor TIP120,-2
+Resistencia 10k,100
+Capacitor 470uF,-5
+Motor DC 5V,100
+Display OLED,100
+LED Azul,-2
+Sensor Ultrasonico HC-SR04,50
+Motor DC 5V,-20
+Sensor LDR,-10
+LED Rojo,-1
+Display LCD 16x2,-2
+LED Azul,-2
+LED Verde,-2
+Motor Servo,-20
+Transistor 2N2222,-2
+Resistencia 4.7k,-2
+Resistencia 4.7k,-1
+LED Verde,-1
+Display LCD 16x2,-20
+Capacitor 470uF,-5
+Motor Servo,-1
+MOSFET IRFZ44N,-10
+Sensor DHT11,-5
+Capacitor 10nF,-10
+Display LCD 16x2,-5
+LED Amarillo,-1
+Capacitor 470uF,-10
+LED Amarillo,-5
+LED Azul,50
+Resistencia 1k,-20
+Display LCD 16x2,-5
+Capacitor 470uF,50
+Capacitor 1uF,-20
+Capacitor 470uF,-5
+Motor DC 5V,-5
+LED Azul,-1
+Capacitor 100uF,-10
+LED Verde,-10
+Display LCD 16x2,-2
+Capacitor 1uF,100
+Driver L298N,-1
+MOSFET IRFZ44N,50
+Resistencia 4.7k,-2
+LED Azul,-5
+Display OLED,-1
+Transistor BC547,-2
+Capacitor 10nF,-10
+Transistor 2N2222,-1
+Arduino Uno,-5
+Diodo 1N4007,100
+Capacitor 10nF,100
+Transistor 2N2222,-10
+Transistor 2N2222,-5
+Resistencia 4.7k,-1
+LED Rojo,-20
+Capacitor 100uF,-2
+Arduino Nano,-2
+Sensor DHT11,-20
+Capacitor 100uF,100
+Sensor LDR,-10
+Resistencia 4.7k,50
+Display OLED,-20
+Resistencia 10k,100
+Capacitor 470uF,-1
+MOSFET IRFZ44N,-20
+Display LCD 16x2,-20
+Capacitor 100uF,-1
+Resistencia 1k,-5
+Arduino Uno,-10
+Sensor Ultrasonico HC-SR04,-2
+Capacitor 100uF,-2
+Sensor DHT11,-1
+Resistencia 10k,-20
+Diodo Zener 5.1V,100
+LED Amarillo,100
+Sensor DHT11,50
+Resistencia 220,-5
+Transistor BC547,50
+Display LCD 16x2,-1
+Display LCD 16x2,-10
+LED Azul,-10
+Capacitor 100uF,-2
+Arduino Uno,100
+Capacitor 10nF,-2
+Motor DC 5V,-2
+LED Rojo,100
+Microcontrolador ESP32,-5
+Resistencia 10k,-10
+Arduino Uno,50
+Resistencia 4.7k,50
+Resistencia 1k,-1
+Microcontrolador ESP32,50
+Microcontrolador ESP32,-2
+Diodo 1N4007,-10
+Resistencia 1k,-10
+MOSFET IRFZ44N,-1
+Sensor DHT11,-1
+Transistor TIP120,100
+Display OLED,100
+LED Rojo,-20
+Resistencia 1k,-5
+Capacitor 1uF,50
+Arduino Nano,-5
+Capacitor 1uF,50
+Motor DC 5V,-2
+Driver L298N,100
+Transistor 2N2222,-10
+Sensor DHT11,-2
+MOSFET IRFZ44N,100
+Diodo 1N4148,-2
+Display LCD 16x2,-2
+Motor DC 5V,-5
+Display LCD 16x2,-10
+Capacitor 100uF,-1
+Resistencia 1k,-10
+Sensor LDR,-20
+Diodo Zener 5.1V,100
+Resistencia 1k,-5
+Sensor DHT11,-20
+LED Amarillo,100
+Display OLED,50
+Resistencia 1k,-20
+Resistencia 1k,50
+Display LCD 16x2,-2
+Arduino Uno,-1
+LED Azul,-1
+Diodo 1N4148,100
+Microcontrolador ESP32,50
+LED Rojo,50
+Capacitor 470uF,-1
+Resistencia 10k,-20
+MOSFET IRFZ44N,-20
+Capacitor 470uF,-2
+MOSFET IRFZ44N,100
+Resistencia 4.7k,-1
+LED Amarillo,-20
+Capacitor 1uF,-5
+Microcontrolador ESP32,-2
+Diodo 1N4148,50
+Transistor BC547,-2
+Arduino Uno,50
+LED Rojo,-10
+Transistor BC547,100
+Microcontrolador ESP32,-2
+Capacitor 1uF,-5
+Display LCD 16x2,-20
+Transistor TIP120,-1
+Diodo 1N4148,-20
+Display LCD 16x2,-20
+LED Rojo,-1
+Transistor TIP120,-10
+LED Rojo,100
+Diodo 1N4148,-20
+Resistencia 4.7k,100
+Diodo 1N4007,-1
+LED Azul,50
+Display LCD 16x2,-20
+Transistor TIP120,-10
+LED Verde,100
+Transistor BC547,-1
+Sensor DHT11,-5
+Resistencia 1k,-10
+MOSFET IRFZ44N,-20
+Driver L298N,-5
+Sensor LDR,100
+Diodo 1N4007,-5
+Sensor Ultrasonico HC-SR04,-5
+Capacitor 10nF,100
+Motor Servo,100
+Capacitor 10nF,100
+Motor DC 5V,-2
+Transistor TIP120,-5
+Display OLED,-2
+Arduino Uno,-1
+MOSFET IRFZ44N,-10
+Motor DC 5V,-20
+Capacitor 1uF,50
+Display OLED,-1
+Motor DC 5V,-2
+Capacitor 100uF,-20
+Transistor 2N2222,50
+Motor DC 5V,-10
+Microcontrolador ESP32,50
+Diodo 1N4007,100
+Arduino Uno,-2
+Arduino Nano,-10
+Transistor TIP120,100
+Sensor LDR,-10
+Transistor TIP120,100
+Resistencia 10k,100
+LED Azul,-1
+Driver L298N,-2
+Motor Servo,-10
+Diodo 1N4007,100
+LED Amarillo,-10
+Microcontrolador ESP32,-20
+Transistor BC547,-10
+Resistencia 4.7k,-1
+Resistencia 10k,-10
+Diodo 1N4007,50
+Motor Servo,-20
+Sensor DHT11,100
+MOSFET IRFZ44N,50
+Resistencia 4.7k,-1
+MOSFET IRFZ44N,-1
+LED Azul,-20
+Resistencia 4.7k,-10
+Diodo Zener 5.1V,-5
+Capacitor 470uF,-5
+Diodo 1N4007,-5
+Diodo Zener 5.1V,50
+Motor Servo,100
+Motor Servo,50
+Motor Servo,-10
+Arduino Uno,-1
+Capacitor 1uF,-10
+Capacitor 10nF,-20
+LED Azul,100
+LED Verde,-20
+Arduino Uno,-10
+Transistor BC547,-5
+Diodo Zener 5.1V,-2
+LED Verde,100
+Microcontrolador ESP32,-1
+LED Azul,-2
+Resistencia 4.7k,-20
+Diodo Zener 5.1V,-10
+Capacitor 1uF,50
+Diodo 1N4148,-5
+Display OLED,-1
+MOSFET IRFZ44N,-2
+Resistencia 1k,-20
+Resistencia 10k,100
+Resistencia 220,-10

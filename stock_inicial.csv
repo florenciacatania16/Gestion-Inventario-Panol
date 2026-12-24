@@ -1,0 +1,31 @@
+Componente,Cantidad
+Resistencia 1k,326
+Resistencia 10k,322
+Resistencia 220,104
+Resistencia 4.7k,166
+Capacitor 100uF,318
+Capacitor 10nF,392
+Capacitor 470uF,185
+Capacitor 1uF,407
+Diodo 1N4007,282
+Diodo 1N4148,219
+Diodo Zener 5.1V,262
+LED Rojo,165
+LED Verde,121
+LED Azul,271
+LED Amarillo,439
+Transistor 2N2222,3I9
+Transistor BC547,110
+Transistor TIP120,440
+MOSFET IRFZ44N,298
+Microcontrolador ESP32,323
+Arduino Nano,123
+Arduino Uno,352
+Sensor LDR,398
+Sensor DHT11,125
+Sensor Ultrasonico HC-SR04,3T8
+Display OLED,218
+Display LCD 16x2,324
+Motor Servo,352
+Motor DC 5V,230
+Driver L298N,426
